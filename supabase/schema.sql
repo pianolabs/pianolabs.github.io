@@ -127,3 +127,12 @@ drop policy if exists "sheets admin update" on storage.objects;
 create policy "sheets admin update" on storage.objects for update using (bucket_id = 'sheets' and public.is_admin());
 drop policy if exists "sheets admin delete" on storage.objects;
 create policy "sheets admin delete" on storage.objects for delete using (bucket_id = 'sheets' and public.is_admin());
+
+-- Uitbreiding december 2026: persoonlijke instellingen
+alter table public.profiles
+  add column if not exists color text not null default '#FFC21A',
+  add column if not exists daily_goal int not null default 10 check (daily_goal between 1 and 120),
+  add column if not exists piano_sound text not null default 'grand' check (piano_sound in ('grand','electric','toy')),
+  add column if not exists bas_voice boolean not null default false,
+  add column if not exists finger_colors boolean not null default true;
+grant update (display_name, play_mode, sound_on, streak, last_practice, color, daily_goal, piano_sound, bas_voice, finger_colors) on public.profiles to authenticated;

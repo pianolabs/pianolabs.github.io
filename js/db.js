@@ -90,7 +90,7 @@ const live = {
 // Mock data so the UI can be tested without a network
 const mockState = {
   user: null,
-  profile: { id: 'u1', display_name: 'Jim', play_mode: 'keyboard', sound_on: true, is_admin: true, streak: 3, last_practice: null },
+  profile: { id: 'u1', display_name: 'Jim', play_mode: 'keyboard', sound_on: true, is_admin: true, streak: 3, last_practice: null, color: '#FFC21A', daily_goal: 10, piano_sound: 'grand', bas_voice: false, finger_colors: true },
   pieces: [],
   lessons: [],
   progress: [],

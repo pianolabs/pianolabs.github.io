@@ -35,7 +35,7 @@ export function failed(retry) {
     ico: 'wifi-off',
     title: 'Dit lukt even niet',
     text: 'Ik kon de gegevens niet ophalen. Check je internet en probeer het nog een keer.',
-    action: h('button', { class: 'btn small dark', onclick: retry }, [icon('refresh', true), 'Probeer opnieuw']),
+    action: h('button', { class: 'btn small', onclick: retry }, [icon('refresh', true), 'Probeer opnieuw']),
   });
 }
 
@@ -54,8 +54,8 @@ export function confetti() {
   document.body.append(c);
   const x = c.getContext('2d');
   c.width = innerWidth; c.height = innerHeight;
-  const colors = ['#ffffff', '#141414', '#ffd400'];
-  const bits = Array.from({ length: 120 }, () => ({
+  const colors = ['#FF3B30', '#FF7A1A', '#FFC21A', '#16C172', '#2C5BFF', '#ffffff', '#141414'];
+  const bits = Array.from({ length: 160 }, () => ({
     x: Math.random() * c.width, y: -20 - Math.random() * c.height * 0.5,
     w: 6 + Math.random() * 6, h: 10 + Math.random() * 8,
     vy: 3 + Math.random() * 4, vx: -2 + Math.random() * 4, r: Math.random() * 6, vr: -0.2 + Math.random() * 0.4,
