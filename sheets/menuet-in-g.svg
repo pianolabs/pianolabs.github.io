@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 532" width="1000" height="532" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1000" height="532" fill="#ffffff"/>
+<text x="500.0" y="52" text-anchor="middle" font-size="34" font-weight="700" fill="#141414">Menuet in G</text>
+<text x="960" y="86" text-anchor="end" font-size="16" fill="#141414">Christian Petzold (vroeger toegeschreven aan J. S. Bach)</text>
+<text x="40" y="86" font-size="14" fill="#555">Onder elke noot staat de letter van de toets.</text>
+<line x1="40" y1="134" x2="960" y2="134" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="146" x2="960" y2="146" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="158" x2="960" y2="158" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="170" x2="960" y2="170" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="182" x2="960" y2="182" stroke="#141414" stroke-width="1.2"/>
+<text x="42" y="192.8" font-size="74.4" fill="#141414" font-family="'Noto Music','Bravura','Segoe UI Symbol','Apple Symbols',serif">&#x1D11E;</text>
+<text x="92" y="139.0" font-size="22" fill="#141414">&#x266F;</text>
+<text x="118" y="156.8" text-anchor="middle" font-size="26" font-weight="700" fill="#141414">3</text>
+<text x="118" y="180.8" text-anchor="middle" font-size="26" font-weight="700" fill="#141414">4</text>
+<ellipse cx="176.875" cy="146.0" rx="7" ry="5" transform="rotate(-20 176.875 146.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="176.875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">D</text>
+<ellipse cx="228.9375" cy="170.0" rx="7" ry="5" transform="rotate(-20 228.9375 170.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="228.9375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<ellipse cx="258.6875" cy="164.0" rx="7" ry="5" transform="rotate(-20 258.6875 164.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="258.6875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">A</text>
+<ellipse cx="288.4375" cy="158.0" rx="7" ry="5" transform="rotate(-20 288.4375 158.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="288.4375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">B</text>
+<ellipse cx="318.1875" cy="152.0" rx="7" ry="5" transform="rotate(-20 318.1875 152.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="318.1875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">C</text>
+<line x1="235.4375" y1="170.0" x2="235.4375" y2="123.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="265.1875" y1="164.0" x2="265.1875" y2="123.2" stroke="#141414" stroke-width="1.4"/>
+<rect x="234.7375" y="123.2" width="31.15" height="5" fill="#141414"/>
+<line x1="281.9375" y1="158.0" x2="281.9375" y2="198.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="311.6875" y1="152.0" x2="311.6875" y2="198.8" stroke="#141414" stroke-width="1.4"/>
+<rect x="281.2375" y="193.8" width="31.15" height="5" fill="#141414"/>
+<line x1="170.375" y1="146.0" x2="170.375" y2="186.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="340.5" y1="134" x2="340.5" y2="182" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="379.375" cy="146.0" rx="7" ry="5" transform="rotate(-20 379.375 146.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="379.375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">D</text>
+<ellipse cx="438.875" cy="170.0" rx="7" ry="5" transform="rotate(-20 438.875 170.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="438.875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<ellipse cx="498.375" cy="170.0" rx="7" ry="5" transform="rotate(-20 498.375 170.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="498.375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<line x1="372.875" y1="146.0" x2="372.875" y2="186.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="445.375" y1="170.0" x2="445.375" y2="129.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="504.875" y1="170.0" x2="504.875" y2="129.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="543.0" y1="134" x2="543.0" y2="182" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="581.875" cy="140.0" rx="7" ry="5" transform="rotate(-20 581.875 140.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="581.875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">E</text>
+<ellipse cx="633.9375" cy="152.0" rx="7" ry="5" transform="rotate(-20 633.9375 152.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="633.9375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">C</text>
+<ellipse cx="663.6875" cy="146.0" rx="7" ry="5" transform="rotate(-20 663.6875 146.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="663.6875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">D</text>
+<ellipse cx="693.4375" cy="140.0" rx="7" ry="5" transform="rotate(-20 693.4375 140.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="693.4375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">E</text>
+<ellipse cx="723.1875" cy="134.0" rx="7" ry="5" transform="rotate(-20 723.1875 134.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="723.1875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">Fis</text>
+<line x1="627.4375" y1="152.0" x2="627.4375" y2="192.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="657.1875" y1="146.0" x2="657.1875" y2="192.8" stroke="#141414" stroke-width="1.4"/>
+<rect x="626.7375" y="187.8" width="31.15" height="5" fill="#141414"/>
+<line x1="686.9375" y1="140.0" x2="686.9375" y2="180.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="716.6875" y1="134.0" x2="716.6875" y2="180.8" stroke="#141414" stroke-width="1.4"/>
+<rect x="686.2375" y="175.8" width="31.15" height="5" fill="#141414"/>
+<line x1="575.375" y1="140.0" x2="575.375" y2="180.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="745.5" y1="134" x2="745.5" y2="182" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="784.375" cy="128.0" rx="7" ry="5" transform="rotate(-20 784.375 128.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="784.375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<ellipse cx="843.875" cy="170.0" rx="7" ry="5" transform="rotate(-20 843.875 170.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="843.875" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<ellipse cx="903.375" cy="170.0" rx="7" ry="5" transform="rotate(-20 903.375 170.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="903.375" y="237.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<line x1="777.875" y1="128.0" x2="777.875" y2="168.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="850.375" y1="170.0" x2="850.375" y2="129.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="909.875" y1="170.0" x2="909.875" y2="129.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="948.0" y1="134" x2="948.0" y2="182" stroke="#141414" stroke-width="1.4"/>
+<line x1="40" y1="330" x2="960" y2="330" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="342" x2="960" y2="342" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="354" x2="960" y2="354" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="366" x2="960" y2="366" stroke="#141414" stroke-width="1.2"/>
+<line x1="40" y1="378" x2="960" y2="378" stroke="#141414" stroke-width="1.2"/>
+<text x="42" y="388.8" font-size="74.4" fill="#141414" font-family="'Noto Music','Bravura','Segoe UI Symbol','Apple Symbols',serif">&#x1D11E;</text>
+<text x="92" y="335.0" font-size="22" fill="#141414">&#x266F;</text>
+<ellipse cx="145.0" cy="348.0" rx="7" ry="5" transform="rotate(-20 145.0 348.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="145.0" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">C</text>
+<ellipse cx="199.9375" cy="342.0" rx="7" ry="5" transform="rotate(-20 199.9375 342.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="199.9375" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">D</text>
+<ellipse cx="231.02083333333334" cy="348.0" rx="7" ry="5" transform="rotate(-20 231.02083333333334 348.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="231.02083333333334" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">C</text>
+<ellipse cx="262.1041666666667" cy="354.0" rx="7" ry="5" transform="rotate(-20 262.1041666666667 354.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="262.1041666666667" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">B</text>
+<ellipse cx="293.1875" cy="360.0" rx="7" ry="5" transform="rotate(-20 293.1875 360.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="293.1875" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">A</text>
+<line x1="193.4375" y1="342.0" x2="193.4375" y2="388.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="224.52083333333334" y1="348.0" x2="224.52083333333334" y2="388.8" stroke="#141414" stroke-width="1.4"/>
+<rect x="192.7375" y="383.8" width="32.48333333333334" height="5" fill="#141414"/>
+<line x1="268.6041666666667" y1="354.0" x2="268.6041666666667" y2="313.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="299.6875" y1="360.0" x2="299.6875" y2="313.2" stroke="#141414" stroke-width="1.4"/>
+<rect x="267.9041666666667" y="313.2" width="32.48333333333331" height="5" fill="#141414"/>
+<line x1="138.5" y1="348.0" x2="138.5" y2="388.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="316.5" y1="330" x2="316.5" y2="378" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="355.5" cy="354.0" rx="7" ry="5" transform="rotate(-20 355.5 354.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="355.5" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">B</text>
+<ellipse cx="410.4375" cy="348.0" rx="7" ry="5" transform="rotate(-20 410.4375 348.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="410.4375" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">C</text>
+<ellipse cx="441.5208333333333" cy="354.0" rx="7" ry="5" transform="rotate(-20 441.5208333333333 354.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="441.5208333333333" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">B</text>
+<ellipse cx="472.60416666666663" cy="360.0" rx="7" ry="5" transform="rotate(-20 472.60416666666663 360.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="472.60416666666663" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">A</text>
+<ellipse cx="503.68749999999994" cy="366.0" rx="7" ry="5" transform="rotate(-20 503.68749999999994 366.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="503.68749999999994" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<line x1="403.9375" y1="348.0" x2="403.9375" y2="394.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="435.0208333333333" y1="354.0" x2="435.0208333333333" y2="394.8" stroke="#141414" stroke-width="1.4"/>
+<rect x="403.2375" y="389.8" width="32.48333333333331" height="5" fill="#141414"/>
+<line x1="479.10416666666663" y1="360.0" x2="479.10416666666663" y2="319.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="510.18749999999994" y1="366.0" x2="510.18749999999994" y2="319.2" stroke="#141414" stroke-width="1.4"/>
+<rect x="478.40416666666664" y="319.2" width="32.48333333333331" height="5" fill="#141414"/>
+<line x1="349.0" y1="354.0" x2="349.0" y2="394.8" stroke="#141414" stroke-width="1.4"/>
+<line x1="527.0" y1="330" x2="527.0" y2="378" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="566.0" cy="372.0" rx="7" ry="5" transform="rotate(-20 566.0 372.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="566.0" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">Fis</text>
+<ellipse cx="620.9375" cy="366.0" rx="7" ry="5" transform="rotate(-20 620.9375 366.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="620.9375" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<ellipse cx="652.0208333333334" cy="360.0" rx="7" ry="5" transform="rotate(-20 652.0208333333334 360.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="652.0208333333334" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">A</text>
+<ellipse cx="683.1041666666667" cy="354.0" rx="7" ry="5" transform="rotate(-20 683.1041666666667 354.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="683.1041666666667" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">B</text>
+<ellipse cx="714.1875000000001" cy="366.0" rx="7" ry="5" transform="rotate(-20 714.1875000000001 366.0)" fill="#141414" stroke="#141414" stroke-width="1"/>
+<text x="714.1875000000001" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">G</text>
+<line x1="627.4375" y1="366.0" x2="627.4375" y2="319.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="658.5208333333334" y1="360.0" x2="658.5208333333334" y2="319.2" stroke="#141414" stroke-width="1.4"/>
+<rect x="626.7375" y="319.2" width="32.48333333333337" height="5" fill="#141414"/>
+<line x1="689.6041666666667" y1="354.0" x2="689.6041666666667" y2="313.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="720.6875000000001" y1="366.0" x2="720.6875000000001" y2="313.2" stroke="#141414" stroke-width="1.4"/>
+<rect x="688.9041666666667" y="313.2" width="32.48333333333337" height="5" fill="#141414"/>
+<line x1="572.5" y1="372.0" x2="572.5" y2="331.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="737.5000000000001" y1="330" x2="737.5000000000001" y2="378" stroke="#141414" stroke-width="1.4"/>
+<ellipse cx="776.5000000000001" cy="360.0" rx="7" ry="5" transform="rotate(-20 776.5000000000001 360.0)" fill="#fff" stroke="#141414" stroke-width="2"/>
+<circle cx="788.5000000000001" cy="360.0" r="2.4" fill="#141414"/>
+<text x="776.5000000000001" y="433.2" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#d30f0f">A</text>
+<line x1="783.0000000000001" y1="360.0" x2="783.0000000000001" y2="319.2" stroke="#141414" stroke-width="1.4"/>
+<line x1="948.0000000000001" y1="330" x2="948.0000000000001" y2="378" stroke="#141414" stroke-width="1.4"/>
+<rect x="952.0000000000001" y="330" width="5" height="48" fill="#141414"/>
+</svg>
